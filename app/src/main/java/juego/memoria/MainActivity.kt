@@ -18,7 +18,7 @@ import juego.memoria.ui.theme.DeepNavy
 import juego.memoria.ui.theme.MemoryGameTheme
 import juego.memoria.features.game.GameViewModel
 
-// Pantallas disponibles — sin Navigation Compose
+// Pantallas disponibles
 enum class Screen { HOME, GAME, RESULT }
 
 class MainActivity : ComponentActivity() {

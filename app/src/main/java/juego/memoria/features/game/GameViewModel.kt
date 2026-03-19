@@ -94,7 +94,7 @@ class GameViewModel : ViewModel() {
             val card2 = state.cards[flippedIds[1]]
 
             if (card1.pairId == card2.pairId) {
-                // ✅ Pareja encontrada
+                //Pareja encontrada
                 val updatedCards = state.cards.toMutableList()
                 updatedCards[flippedIds[0]] = updatedCards[flippedIds[0]].copy(isMatched = true)
                 updatedCards[flippedIds[1]] = updatedCards[flippedIds[1]].copy(isMatched = true)
@@ -115,7 +115,7 @@ class GameViewModel : ViewModel() {
                     )
                 }
             } else {
-                // ❌ No coinciden — volver a ocultar
+                //No coinciden — volver a ocultar
                 val updatedCards = state.cards.toMutableList()
                 updatedCards[flippedIds[0]] = updatedCards[flippedIds[0]].copy(isFlipped = false)
                 updatedCards[flippedIds[1]] = updatedCards[flippedIds[1]].copy(isFlipped = false)
